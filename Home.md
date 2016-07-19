@@ -14,7 +14,7 @@ Previous talks in the Info section:
 
 * Added a 'View All' link button to the talk archive page(/talks)
 
-sshot
+![home](https://cloud.githubusercontent.com/assets/99207/16953246/9ed3dab0-4dcc-11e6-80f3-5ef20593008c.jpg)
 	
 ## Talks archive page
 
