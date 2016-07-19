@@ -20,13 +20,14 @@ Previous talks in the Info section:
 
 At `/talks` we get the list of all talks. At the moment it is only a raw link list, with no pagination
 
-sshot
+![](https://cloud.githubusercontent.com/assets/99207/16953360/01b094d4-4dcd-11e6-90b8-25bee64ef5c5.jpg)
 
 ## Talk page
 
 Now the talk html is wrapped in a new custom Handlebar layout:
 
-sshots
+https://cloud.githubusercontent.com/assets/99207/16953369/0b09368a-4dcd-11e6-860f-4c1c53255068.jpg
+https://cloud.githubusercontent.com/assets/99207/16953375/12d1bd10-4dcd-11e6-8013-a31723181371.jpg
 
 This is a first idea, just to get the ball rolling. 
 It's a three cols grid, with two equal sized fixed width sidebars and a fluid main central colum, implemented with Flexbox.
